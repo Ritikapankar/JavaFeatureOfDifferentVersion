@@ -38,4 +38,4 @@ public String analyzeObject(Object obj) {
 Choose Java 17: If you are migrating a massive legacy application from Java 8/11 and need an incredibly stable, highly supported modern baseline.
 
 Choose Java 21: For all new projects, microservices, and modern web applications. The performance gains from Virtual Threads are too massive to ignore.
-📊 Quick Comparison MatrixFeature / CapabilityJava 8Java 17Java 21Release Year201420212023Lambdas & Streams✅ Yes✅ Yes✅ Yesvar Keyword❌ No✅ Yes✅ YesRecords & Text Blocks❌ No✅ Yes✅ YesSealed Classes❌ No✅ Yes✅ YesVirtual Threads❌ No❌ No✅ YesSequenced Collections❌ No❌ No✅ Yes
+
